@@ -1,0 +1,31 @@
+{
+  "cli": {
+    "appVersionSource": "remote",
+    "version": ">= 0.55.0"
+  },
+  "build": {
+    "development": {
+      "android": {
+        "buildType": "apk"
+      },
+      "ios": {
+          "simulator": true,
+          "buildConfiguration": "Debug"
+      },
+      "distribution": "internal"
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "ios": {
+          "buildConfiguration": "Release"
+      },
+      "distribution": "store",
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

@@ -1,0 +1,99 @@
+
+{
+	"expo": {
+		"name": "Mi App Proveedor",
+		"slug": "miapp-proveedor",
+		"owner": "your-expo-username",
+		"version": "0.4.0",
+		"orientation": "portrait",
+		"splash": {
+			"image": "./assets/logo.png",
+			"resizeMode": "contain",
+			"backgroundColor": "#021C5B"
+		},
+		"updates": {
+			"enabled": true,
+			"checkAutomatically": "ON_ERROR_RECOVERY",
+			"fallbackToCacheTimeout": 0
+		},
+		"assetBundlePatterns": [ "**/*" ],
+		"ios": {
+			"bundleIdentifier": "com.example.miappproveedor",
+			"supportsTablet": false,
+			"userInterfaceStyle": "light",
+			"icon": "./assets/iconAppStore.png",
+			"config": {
+				"googleMapsApiKey": ""
+			},
+			"infoPlist": {
+				"NSCameraUsageDescription": "Permite a la app usar tu cámara",
+				"NSLocationWhenInUseUsageDescription": "Permite a la app conocer tu ubicación para recomendar servicios cercanos",
+				"UIBackgroundModes": ["location"]
+			}
+		},
+		"android": {
+			"jsEngine": "hermes",
+			"package": "com.example.miappproveedor",
+			"userInterfaceStyle": "automatic",
+			"adaptiveIcon": {
+				"foregroundImage": "./assets/iconPlay.png",
+				"backgroundColor": "#021C5B"
+			},
+			"versionCode": 6,
+			"config": {
+				"googleMaps": {
+				  "apiKey": ""
+				}
+			  },
+			"permissions": [
+				"CAMERA",
+				"LOCATION",
+				"ACCESS_FINE_LOCATION",
+				"RECEIVE_BOOT_COMPLETED",
+				"ACCESS_BACKGROUND_LOCATION"
+			],
+			//"googleServicesFile": "./google-services.json",
+			"intentFilters": [
+				{
+				"action": "VIEW",
+				"autoVerify": true,
+				"data": [
+				{
+					"scheme": "https",
+					"host": "example.com",
+					//"pathPrefix": "/client"
+				}],
+					"category": ["BROWSABLE", "DEFAULT"]
+				}
+			]
+		},
+		"description": "Aplicación de administración de servicios de limpieza para vehículos",
+		"plugins": [
+			["expo-system-ui"],
+			[
+				"expo-camera",
+				{
+				"cameraPermission": "Permite a la app usar tu cámara."
+				}
+			],
+			[
+				"expo-notifications",
+				{
+				"icon": "./assets/iconNoti.png",
+				"color": "#DEE2FD"
+				}
+			],
+			[
+				"expo-location",
+				{
+				"isAndroidBackgroundLocationEnabled": "Permite que la app use tu ubicación todo el tiempo para enviarte propuestas de servicios."
+				}
+			]
+		],
+		"extra":{
+			"eas":{
+				"projectId": "00000000-0000-0000-0000-000000000000"
+			}
+		}
+  	}
+}
